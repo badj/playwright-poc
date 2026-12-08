@@ -10,18 +10,35 @@
   "author": "Jacob Badenhorst",
   "license": "MIT",
   "devDependencies": {
-    "@playwright/test": "^1.59.1",
-    "@types/node": "^22.15.3",
-    "allure": "3.20.1",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "allure": "^3.7.0",
     "allure-js-commons": "^3.3.0",
-    "allure-playwright": "^3.3.0",
-    "monocart-reporter": "^2.9.21",
+    "allure-playwright": "^3.16.0 ",
+    "monocart-reporter": "^2.15.1",
     "playwright-ai-reporter": "^0.1.3"
   },
   "dependencies": {
     "@octokit/rest": "^22.0.1",
     "playwright-extra": "^4.3.6",
-    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "puppeteer-extra-plugin-stealth": "^2.10.4",
     "wiremock": "^3.13.0"
+  },
+  "directories": {
+    "test": "tests"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/badj/playwright-poc.git"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/badj/playwright-poc/issues"
+  },
+  "homepage": "https://github.com/badj/playwright-poc#readme",
+  "overrides": {
+    "glob": "^14.0.6",
+    "minimatch": "^11.0.8",
+    "tar": "^8.0.2"
   }
 }
